@@ -6,6 +6,7 @@
 // Útil para demonstrar o ALB: ao recarregar, o Instance ID
 // pode mudar, mostrando outra instância assumindo o tráfego.
 // 
+//
 
 import React from "react";
 import useEC2Info from "../../hooks/useEC2Info";
